@@ -15,6 +15,7 @@ from pipelines.components import (
     evaluate_model,
     ingest_data,
     prepare_features,
+    register_model,
     train_model,
     validate_data,
 )
@@ -58,12 +59,15 @@ def scoring_pipeline(
         kfp_run_id=dsl.PIPELINE_JOB_ID_PLACEHOLDER,
     )
 
-    evaluate_model(
+    eval_task = evaluate_model(
         model=train_task.outputs["model"],
         test_data=prep_task.outputs["test_data"],
         run_id=train_task.outputs["Output"],
         mlflow_uri=mlflow_uri,
     )
+
+    register_task = register_model(run_id=train_task.outputs["Output"], mlflow_uri=mlflow_uri)
+    register_task.after(eval_task)  # on n'enregistre qu'un modèle évalué
 
 
 if __name__ == "__main__":
