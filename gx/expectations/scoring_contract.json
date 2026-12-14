@@ -1,7 +1,7 @@
 {
   "expectations": [
     {
-      "id": "b57910bb-9bdc-4dc5-ba5c-e4b3f0af0b91",
+      "id": "c18d17b5-03ee-4326-ae7f-ed5530e8dc34",
       "kwargs": {
         "column_set": [
           "duration",
@@ -33,7 +33,7 @@
       "type": "expect_table_columns_to_match_set"
     },
     {
-      "id": "0ff5a7b7-abc5-43ef-9d67-2784e0451eb9",
+      "id": "8f1201b9-38e4-494a-8e6a-03e02752b054",
       "kwargs": {
         "min_value": 80
       },
@@ -42,7 +42,7 @@
       "type": "expect_table_row_count_to_be_between"
     },
     {
-      "id": "088861ed-f384-41df-a41a-967982ff49b7",
+      "id": "7c80c2e0-1e2b-4d87-b736-85e474131e24",
       "kwargs": {
         "column": "duration"
       },
@@ -51,7 +51,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "8e4084cb-f1cc-4ad9-9389-309dfacb510e",
+      "id": "a99debd7-aee0-4375-a23e-6b17167a4664",
       "kwargs": {
         "column": "duration",
         "type_list": [
@@ -68,7 +68,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "8970be0c-a823-4ffc-8b8b-435aed746538",
+      "id": "22e87feb-4d1e-4802-a0f3-61c93191f936",
       "kwargs": {
         "column": "credit_amount"
       },
@@ -77,7 +77,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "b6d88c3d-9e3c-421f-b735-75854860e7d2",
+      "id": "cc8e8c1e-d7f3-43a2-b298-3a7b92b8de9e",
       "kwargs": {
         "column": "credit_amount",
         "type_list": [
@@ -94,7 +94,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "47675da0-fb4c-40de-a160-a04adabdff65",
+      "id": "4a60e092-0541-45ac-88b5-a830d26ba964",
       "kwargs": {
         "column": "installment_commitment"
       },
@@ -103,7 +103,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "29aad5e8-5854-40de-8796-4dd5832c9efd",
+      "id": "8c6bab8e-a619-45a0-a553-a58703249e23",
       "kwargs": {
         "column": "installment_commitment",
         "type_list": [
@@ -120,7 +120,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "e99336e6-9660-41f3-8996-31f8ff8fdbb6",
+      "id": "058e7975-b520-488c-87ca-a72f7bf1b0dd",
       "kwargs": {
         "column": "residence_since"
       },
@@ -129,7 +129,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "9151253d-e296-4555-a455-8a5a1564b9d9",
+      "id": "a8be5a4f-5413-4f54-8838-5fb3ab325c63",
       "kwargs": {
         "column": "residence_since",
         "type_list": [
@@ -146,7 +146,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "457e49fb-6624-4b9d-aa35-bcc576f4d8be",
+      "id": "c60232a5-c53b-4d84-b4d3-232605e45c7a",
       "kwargs": {
         "column": "age"
       },
@@ -155,7 +155,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "18a96a6a-0c74-47d4-a050-797bbfb67320",
+      "id": "42e385a9-7333-4e5f-9f39-b6b873c91bb9",
       "kwargs": {
         "column": "age",
         "type_list": [
@@ -172,7 +172,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "b557ea51-df0d-4bf0-a19e-b7d7df38d225",
+      "id": "abc9bac8-2019-4759-b28a-fd41e7fd4c3c",
       "kwargs": {
         "column": "existing_credits"
       },
@@ -181,7 +181,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "435b11cb-e34d-46a1-b56f-c7ff413f8455",
+      "id": "cc5433ef-29b4-4c06-9658-177b16fe8ae5",
       "kwargs": {
         "column": "existing_credits",
         "type_list": [
@@ -198,7 +198,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "b16786af-950f-4230-849b-1abf3f3f3a47",
+      "id": "65303d99-5ea3-4a77-95b6-04c66a39fd9b",
       "kwargs": {
         "column": "num_dependents"
       },
@@ -207,7 +207,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "e05bcd1d-314c-4f0e-b3ae-4ecf19f604fb",
+      "id": "8bc28dd1-e3f4-446a-b74e-9d0a69ca3cd4",
       "kwargs": {
         "column": "num_dependents",
         "type_list": [
@@ -224,7 +224,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "eb43c5ff-1432-4d29-8410-6a5dda0dd347",
+      "id": "a3f4b8fc-00bb-49eb-b97c-68445803a47b",
       "kwargs": {
         "column": "checking_status"
       },
@@ -233,7 +233,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "72d8f67d-ae05-4d16-8bdc-060ae93378e0",
+      "id": "b4794f16-c5b1-452a-8239-d4879d5081ae",
       "kwargs": {
         "column": "checking_status",
         "type_list": [
@@ -248,7 +248,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "1f4c73d8-7545-4213-aa5b-128a2ff24e20",
+      "id": "4cd21b63-5bba-4ed2-aef3-5ec9e13de7b9",
       "kwargs": {
         "column": "credit_history"
       },
@@ -257,7 +257,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "4d41aa1c-7fa2-48ea-b1df-9f3c0338d0dc",
+      "id": "228a7337-d9dd-4434-937e-90bcb043d605",
       "kwargs": {
         "column": "credit_history",
         "type_list": [
@@ -272,7 +272,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "2a39d1be-b7ea-4b54-998c-f2582872a18f",
+      "id": "bf4a9960-9bac-4ac3-bbc1-cbaa82db2707",
       "kwargs": {
         "column": "purpose"
       },
@@ -281,7 +281,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "60f6cc19-03f4-4f46-b2da-dc9e783a4445",
+      "id": "ae71de88-dfd4-4e2b-87ca-61640d75a025",
       "kwargs": {
         "column": "purpose",
         "type_list": [
@@ -296,7 +296,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "d1de71ed-a9f3-48f0-a738-5cbae7897584",
+      "id": "71d01beb-87b9-477e-9735-9a63da97c9d7",
       "kwargs": {
         "column": "savings_status"
       },
@@ -305,7 +305,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "1f790751-4457-469e-9873-7550f93f1693",
+      "id": "a5036bbd-2318-4c37-b625-c44fdd634507",
       "kwargs": {
         "column": "savings_status",
         "type_list": [
@@ -320,7 +320,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "271938b0-751c-48fb-896f-894efae6d418",
+      "id": "380d591c-7e41-4bcb-8946-24fddf44eefc",
       "kwargs": {
         "column": "employment"
       },
@@ -329,7 +329,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "721b0b1f-51b1-48e1-b4f4-0de5e3b0e480",
+      "id": "ab392097-84f3-43c1-b0fd-b25205bfcd25",
       "kwargs": {
         "column": "employment",
         "type_list": [
@@ -344,7 +344,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "1e4dca6f-c990-478c-ac01-6e9867967411",
+      "id": "c9823168-40f5-4e9c-872c-fd09438b92d7",
       "kwargs": {
         "column": "personal_status"
       },
@@ -353,7 +353,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "d56e2ab0-3766-4d57-a485-292d6de37333",
+      "id": "f5c5499c-62dd-49fc-83f8-8773563872cc",
       "kwargs": {
         "column": "personal_status",
         "type_list": [
@@ -368,7 +368,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "1efc04a5-e428-4240-8539-dada9ac21782",
+      "id": "9df81892-d7aa-4bb6-9568-2653d93993a2",
       "kwargs": {
         "column": "other_parties"
       },
@@ -377,7 +377,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "6e88edc4-e125-434c-ba36-1692654f5338",
+      "id": "3a235c38-8b5c-4a1a-a381-5b0bf1cae0c4",
       "kwargs": {
         "column": "other_parties",
         "type_list": [
@@ -392,7 +392,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "8b8b897c-e290-4e96-becc-58337a2280a0",
+      "id": "19d83f1e-643c-4d3c-9a85-6ccf3f2421a1",
       "kwargs": {
         "column": "property_magnitude"
       },
@@ -401,7 +401,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "2277eb56-bfb0-4269-a476-9ef71decc405",
+      "id": "ecf0c32e-5577-48c8-9a43-efcf23aa14b5",
       "kwargs": {
         "column": "property_magnitude",
         "type_list": [
@@ -416,7 +416,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "f34f5cf9-e2c1-4f4a-800a-f004e8817f4c",
+      "id": "1420a680-f129-44a6-89ff-48482321790e",
       "kwargs": {
         "column": "other_payment_plans"
       },
@@ -425,7 +425,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "f2036516-9b8a-4f14-a927-7bbad49348ea",
+      "id": "94db6fff-5d09-4fa3-89c6-5d10864ccaef",
       "kwargs": {
         "column": "other_payment_plans",
         "type_list": [
@@ -440,7 +440,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "ec0f3f94-08c5-45cb-b5a6-a1db471ace30",
+      "id": "c8580ecf-2682-4e7b-a7c8-ce9e37df365c",
       "kwargs": {
         "column": "housing"
       },
@@ -449,7 +449,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "da66478a-a9d7-4ad2-b82f-52e8482556cc",
+      "id": "4ef20201-4a5c-4f4c-8642-04bda51e2561",
       "kwargs": {
         "column": "housing",
         "type_list": [
@@ -464,7 +464,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "41526f24-8520-4b6c-84d2-1cc37868f9ae",
+      "id": "eb11ce89-7082-426c-8f9d-96b9a1705ccc",
       "kwargs": {
         "column": "job"
       },
@@ -473,7 +473,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "22f6c136-2af4-435e-b093-f6841ab481c4",
+      "id": "f920aceb-14dc-40dd-aec1-b56ba4b796c8",
       "kwargs": {
         "column": "job",
         "type_list": [
@@ -488,7 +488,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "1907e790-ebd4-4002-a172-d04f524bf2f3",
+      "id": "f4d917ba-746a-4a41-b207-e22656e8d16f",
       "kwargs": {
         "column": "own_telephone"
       },
@@ -497,7 +497,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "005306c4-635e-4dce-8b57-9458559a226b",
+      "id": "1cc2fb46-07c3-4ebe-9500-6cccd0c18d94",
       "kwargs": {
         "column": "own_telephone",
         "type_list": [
@@ -512,7 +512,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "6b988cb1-3850-4b82-afb9-e6e89946f523",
+      "id": "7980cf26-dcce-43e3-a5ff-b6247ded8da4",
       "kwargs": {
         "column": "foreign_worker"
       },
@@ -521,7 +521,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "f2cb3307-dfe1-4d91-a48b-156d90623695",
+      "id": "aa8b8cee-404a-45de-9252-ebd7d64db95b",
       "kwargs": {
         "column": "foreign_worker",
         "type_list": [
@@ -536,7 +536,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "7d08af63-03dd-46ed-9819-f7f0ce259f93",
+      "id": "4690b0bf-b45b-491d-8322-e1ff82e1ca8c",
       "kwargs": {
         "column": "credit_risk"
       },
@@ -545,7 +545,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "c928486d-b80a-480a-a2cb-6012d9b67098",
+      "id": "f8025bea-d8b9-48c6-a47f-01b0b9b36620",
       "kwargs": {
         "column": "credit_risk",
         "type_list": [
@@ -560,7 +560,7 @@
       "type": "expect_column_values_to_be_in_type_list"
     },
     {
-      "id": "663fb007-fb42-427c-9cea-4900255f0f75",
+      "id": "a5cfa4b5-c4a2-499b-9955-7dc423b7cc74",
       "kwargs": {
         "column": "duration",
         "max_value": 116.0,
@@ -572,7 +572,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "7efd8535-38f4-4160-87b8-3101868dbfb0",
+      "id": "4fa9cf80-a51d-45ba-af0d-07187017047d",
       "kwargs": {
         "column": "credit_amount",
         "max_value": 31614.0,
@@ -584,7 +584,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "facafb98-b11c-45a0-99bc-3b5a402e7c66",
+      "id": "1d1d0c6a-e631-4559-b91a-eacbc1ca9efe",
       "kwargs": {
         "column": "installment_commitment",
         "max_value": 7.0,
@@ -596,7 +596,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "9d48e340-3a43-4d7a-b621-7217166e490b",
+      "id": "d8e0344d-0962-4502-8dd5-001641746708",
       "kwargs": {
         "column": "residence_since",
         "max_value": 7.0,
@@ -608,7 +608,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "8a0bb625-b8eb-4452-b601-09eefadee628",
+      "id": "ee63bff3-d3c4-46fc-821f-d3725961ce56",
       "kwargs": {
         "column": "age",
         "max_value": 131.0,
@@ -620,7 +620,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "4005649b-b3db-49f8-afa5-6e3c508c414f",
+      "id": "a0ad1663-b7e2-443d-908e-5a507ae88d00",
       "kwargs": {
         "column": "existing_credits",
         "max_value": 7.0,
@@ -632,7 +632,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "e7196ded-7d05-4ef1-a3f8-1687080ef1f1",
+      "id": "c19edfef-0e71-454e-9539-65821f2551d5",
       "kwargs": {
         "column": "num_dependents",
         "max_value": 3.0,
@@ -644,7 +644,84 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "414939b5-5263-439a-9d5b-bc28f59dc86f",
+      "id": "3f83d77d-0e45-4a9e-8ebe-a35bb81b7e8e",
+      "kwargs": {
+        "column": "duration",
+        "max_value": 31.155,
+        "min_value": 13.8467
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "1e6246d2-b22c-435a-8797-1a4ea7792644",
+      "kwargs": {
+        "column": "credit_amount",
+        "max_value": 4784.3869,
+        "min_value": 2126.3942
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "cae8423b-4a53-4e93-9774-48dd63ebb5e5",
+      "kwargs": {
+        "column": "installment_commitment",
+        "max_value": 4.4119,
+        "min_value": 1.9608
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "49743db7-c91e-4bfb-b757-7951b2c5a729",
+      "kwargs": {
+        "column": "residence_since",
+        "max_value": 4.245,
+        "min_value": 1.8867
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "dc037b4f-0116-496b-9f41-67e1ba42dc5e",
+      "kwargs": {
+        "column": "age",
+        "max_value": 52.9856,
+        "min_value": 23.5492
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "2f4c53a2-be8f-4926-9409-bc61b4d5748c",
+      "kwargs": {
+        "column": "existing_credits",
+        "max_value": 2.1113,
+        "min_value": 0.9383
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "2362aa5b-8e47-4245-a8f2-0439440cecaa",
+      "kwargs": {
+        "column": "num_dependents",
+        "max_value": 1.74,
+        "min_value": 0.7733
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "067a956c-b3ba-4bf9-a97c-fe3c701b2950",
       "kwargs": {
         "column": "checking_status",
         "mostly": 0.99,
@@ -660,7 +737,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "7243143b-5d42-49dc-ae97-9500c88e82f7",
+      "id": "e8d840f4-9dda-4cf9-bb29-c18cef2b6883",
       "kwargs": {
         "column": "credit_history",
         "mostly": 0.99,
@@ -677,7 +754,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "8280140e-3611-4bb2-a6e0-6b6899a86702",
+      "id": "d2cf70a7-939f-4841-9826-56ded0ea8d15",
       "kwargs": {
         "column": "purpose",
         "mostly": 0.99,
@@ -699,7 +776,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "9e2bd493-40cf-4764-bd08-d9105f293002",
+      "id": "226c3de5-eaca-4874-960f-eb7b2b22749e",
       "kwargs": {
         "column": "savings_status",
         "mostly": 0.99,
@@ -716,7 +793,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "b1349f5c-b4cf-4e0b-af4f-f7c2c23d7e9f",
+      "id": "6b339300-0f29-455f-8ec6-2422b683c80c",
       "kwargs": {
         "column": "employment",
         "mostly": 0.99,
@@ -733,7 +810,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "cf66707d-7209-47df-aa33-91ef8c5a1145",
+      "id": "6c9ca8ee-9ddc-472e-8e11-96cc0e2ba28a",
       "kwargs": {
         "column": "personal_status",
         "mostly": 0.99,
@@ -749,7 +826,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "10a5ee15-4228-48a4-878a-f79216094143",
+      "id": "8ea16f68-9948-4aa1-b370-f10a0520a6f5",
       "kwargs": {
         "column": "other_parties",
         "mostly": 0.99,
@@ -764,7 +841,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "9a4f6dfc-fd87-44b7-916c-d1c3d9847754",
+      "id": "45ea18a1-1e70-484f-8677-f990e1390ad6",
       "kwargs": {
         "column": "property_magnitude",
         "mostly": 0.99,
@@ -780,7 +857,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "b1a18cd2-e7fd-4540-9fa5-87325a474fff",
+      "id": "8561ca63-066a-4388-b6a0-d839757b4ade",
       "kwargs": {
         "column": "other_payment_plans",
         "mostly": 0.99,
@@ -795,7 +872,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "7839d79d-c776-4485-80c1-49075ab6a2a1",
+      "id": "af5559e9-ef30-463e-aaeb-5895e17bf5db",
       "kwargs": {
         "column": "housing",
         "mostly": 0.99,
@@ -810,7 +887,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "5d5b65c7-1422-4d06-8444-9b8e3ac40265",
+      "id": "542ee15d-9f48-430d-8d18-072e3971e2fe",
       "kwargs": {
         "column": "job",
         "mostly": 0.99,
@@ -826,7 +903,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "f103fad8-07a5-4964-a474-8b307f40117f",
+      "id": "84b3c9d3-f3c3-4c34-b683-49771d820d67",
       "kwargs": {
         "column": "own_telephone",
         "mostly": 0.99,
@@ -840,7 +917,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "311ee1ea-2991-4746-8031-9e0ad71e464b",
+      "id": "22f66b67-bb30-4dc1-b10d-8e88fedb749d",
       "kwargs": {
         "column": "foreign_worker",
         "mostly": 0.99,
@@ -854,7 +931,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "id": "afcb4305-9c32-42ce-b186-dc0fd2ff75c1",
+      "id": "7ccfbda0-7109-430a-83ba-9f0567dbd07d",
       "kwargs": {
         "column": "credit_risk",
         "value_set": [
@@ -868,7 +945,7 @@
     },
     {
       "description": "Au moins 15% de \u00ab bad \u00bb",
-      "id": "4748b04c-763b-49e4-9f6a-3bf7d39e9e31",
+      "id": "f26eec6d-52c2-4285-8bcf-e6ab7e35fc18",
       "kwargs": {
         "column": "credit_risk",
         "mostly": 0.15,
@@ -882,7 +959,7 @@
     },
     {
       "description": "Au plus 60% de \u00ab bad \u00bb",
-      "id": "705d7998-264b-4240-abeb-3b969c7572be",
+      "id": "e707bd96-dcc6-4af7-89c2-58456e537f63",
       "kwargs": {
         "column": "credit_risk",
         "mostly": 0.4,

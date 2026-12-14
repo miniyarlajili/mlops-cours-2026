@@ -33,6 +33,7 @@ CHECKPOINT = "scoring_gate"  # gx/checkpoints/scoring_gate.json
 REFERENCE_CSV = Path("data/processed/train.csv")  # données d'entraînement (src/prepare.py)
 REPORT_JSON = Path("reports/validation.json")
 REPORT_HTML = Path("reports/validation.html")
+MEAN_FACTOR = 1.5  # mission Lab 3 : écart toléré sur la moyenne d'une colonne numérique
 MOSTLY = 0.99  # tolérance des contrôles de valeurs : jusqu'à 1 % hors domaine
 NUMERIC_TYPES = ["int64", "int32", "float64", "float32", "Int64", "Float64"]
 TEXT_TYPES = ["object", "str", "string", "category"]
@@ -73,6 +74,23 @@ def build_expectations(cfg: DatasetConfig, ref: pd.DataFrame) -> list:
                 mostly=MOSTLY,
             )
         )
+
+    # 3 bis (mission Lab 3). Numériques : la MOYENNE reste proche de celle de l'entraînement
+    #    (entre moyenne / MEAN_FACTOR et moyenne × MEAN_FACTOR). Les bornes larges ci-dessus
+    #    laissent passer un export où deux colonnes de même ordre de grandeur sont inversées
+    #    (age <-> duration) ou une unité légèrement différente (semaines au lieu de mois) :
+    #    chaque valeur reste plausible, mais la colonne entière change de niveau. Le facteur
+    #    1,5 laisse passer les dérives naturelles du scénario de drift (×1,4 ; ×1,3 ; -8 ans).
+    for col in numeric:
+        mean = float(ref[col].mean())
+        if mean > 0:
+            add(
+                E.ExpectColumnMeanToBeBetween(
+                    column=col,
+                    min_value=round(mean / MEAN_FACTOR, 4),
+                    max_value=round(mean * MEAN_FACTOR, 4),
+                )
+            )
 
     # 4. Catégorielles : modalités vues à l'entraînement (une autre est inconnue du modèle)
     for col in categorical:
