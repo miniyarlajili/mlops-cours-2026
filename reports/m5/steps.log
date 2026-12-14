@@ -1,0 +1,87 @@
+### 1.3
+16
+15
+30080/tcp -> 0.0.0.0:30080
+### 2
+namespace/scoring created
+### 3
+inferenceservice.serving.kserve.io/scoring-model created
+inferenceservice.serving.kserve.io/scoring-model condition met
+NAME            URL                                                  READY   PREV   LATEST   PREVROLLEDOUTREVISION   LATESTREADYREVISION             AGE
+scoring-model   http://scoring-model-predictor.scoring.example.com   True           100                              scoring-model-predictor-00001   86s
+NAME                                                  URL                                                  LATESTCREATED                   LATESTREADY                     READY   REASON
+service.serving.knative.dev/scoring-model-predictor   http://scoring-model-predictor.scoring.example.com   scoring-model-predictor-00001   scoring-model-predictor-00001   True    
+
+NAME                                                         CONFIG NAME               GENERATION   READY   REASON   ACTUAL REPLICAS   DESIRED REPLICAS
+revision.serving.knative.dev/scoring-model-predictor-00001   scoring-model-predictor   1            True             1                 1
+
+NAME                                                                           DESIREDSCALE   ACTUALSCALE   READY   REASON
+podautoscaler.autoscaling.internal.knative.dev/scoring-model-predictor-00001   1              1             True    
+NAME                                                        READY   STATUS    RESTARTS   AGE
+scoring-model-predictor-00001-deployment-5bd4c694c7-mgvzn   2/2     Running   0          86s
+### 4.1
+scoring-model-predictor.scoring.example.com
+{"status":"ok","model_loaded":true}
+### 4.2
+{"model_version":"9","positive_class":"bad","threshold":0.3182,"predictions":[{"probability":0.5091253519058228,"prediction":1},{"probability":0.2659958302974701,"prediction":0}]}
+### 4.3
+9 0.3182
+    "threshold": 0.3182,
+        "model_version": "9",
+### 4.4
+pod "client-test" deleted from scoring namespace
+error: timed out waiting for the condition
+### 5.1
+inferenceservice.serving.kserve.io/scoring-model configured
+inferenceservice.serving.kserve.io/scoring-model condition met
+NAME            URL                                                  READY   PREV   LATEST   PREVROLLEDOUTREVISION   LATESTREADYREVISION             AGE
+scoring-model   http://scoring-model-predictor.scoring.example.com   True           100                              scoring-model-predictor-00002   3m43s
+NAME                            DESIREDSCALE   ACTUALSCALE   READY   REASON
+scoring-model-predictor-00001   1              1             True    
+scoring-model-predictor-00002   1              1             True    
+    "autoscaling.knative.dev/class": "kpa.autoscaling.knative.dev",
+    "autoscaling.knative.dev/max-scale": "5",
+    "autoscaling.knative.dev/metric": "rps",
+    "autoscaling.knative.dev/min-scale": "0",
+    "autoscaling.knative.dev/scale-down-delay": "30s",
+    "autoscaling.knative.dev/target": "200",
+    "autoscaling.knative.dev/window": "60s",
+dernier appel à 22:30:05
+0 pod après 121 s
+Démarrage à froid : HTTP 200 en 5.073256 s
+Appel suivant : HTTP 200 en 0.012537 s
+DONE
+### 7.1
+inferenceservice.serving.kserve.io/scoring-model configured
+MODEL_VERSION=9
+sha256:c31baf2db7724bd9e4d24a8b999760d903995d365259b4e04370a1fb3dc639fe
+localhost:5001/scoring-api:2.0.0
+e1f6d0656bbdcbfee3c81aeac9aa607084af6ab242fb14bf0dd90fc3f04feadd
+{"version":"2.0.0","model_version":"9"}
+scoring-v2
+{"name":"scoring-api","tags":["1.0.0","2.0.0"]}
+
+### 7.2
+inferenceservice.serving.kserve.io/scoring-model configured
+inferenceservice.serving.kserve.io/scoring-model condition met
+NAME            URL                                                  READY   PREV   LATEST   PREVROLLEDOUTREVISION           LATESTREADYREVISION             AGE
+scoring-model   http://scoring-model-predictor.scoring.example.com   True    90     10       scoring-model-predictor-00007   scoring-model-predictor-00008   48m
+### 7.3 (200 requêtes /metadata)
+    183 "api_version":"1.0.0"
+     17 "api_version":"2.0.0"
+{"version":"2.0.0","model_version":"9"}
+"api_version":"1.0.0"
+### 7.3b prédictions v1 (prev) vs v2 (latest) sur la même requête
+{"model_version":"9","positive_class":"bad","threshold":0.3182,"predictions":[{"probability":0.5091253519058228,"prediction":1},{"probability":0.2659958302974701,"prediction":0}]}
+{"model_version":"9","positive_class":"bad","threshold":0.3182,"predictions":[{"probability":0.5091253519058228,"prediction":1},{"probability":0.2659958302974701,"prediction":0}]}
+### 7.4 promotion
+inferenceservice.serving.kserve.io/scoring-model patched
+NAME            URL                                                  READY   PREV   LATEST   PREVROLLEDOUTREVISION   LATESTREADYREVISION             AGE
+scoring-model   http://scoring-model-predictor.scoring.example.com   True           100                              scoring-model-predictor-00008   59m
+50 requêtes après promotion :
+     50 "api_version":"2.0.0"
+### 4.4 (depuis un pod)
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+{"status":"ok","model_loaded":true}
+pod "client-test" deleted from scoring namespace
