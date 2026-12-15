@@ -8,7 +8,9 @@
 FROM python:3.12-slim AS builder
 WORKDIR /build
 COPY packaging/requirements.txt .
-RUN pip install --no-cache-dir --target=/deps -r requirements.txt
+RUN pip install --no-cache-dir --target=/deps -r requirements.txt \
+    # mission Lab 4 : les tests embarqués des paquets ne servent pas en production
+    && find /deps -depth -type d -name tests -exec rm -rf {} +
 
 # --- Stage 2 : runtime — uniquement ce qui sert à répondre aux requêtes ---------------
 FROM python:3.12-slim AS runtime
